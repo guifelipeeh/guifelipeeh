@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou Guilherme Andrade
 
-<!--
-**guifelipeeh/guifelipeeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor de Hardware e Informática há 5 anos e estudante de Sistemas de Informação na Unoeste e na Descomplica Faculdade das Américas.
 
-Here are some ideas to get you started:
+Tenho interesse em tecnologia aplicada à educação e no desenvolvimento de projetos web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+- [Portfólio pessoal](https://github.com/guifelipeeh/portfolio) — meu portfólio web.
+- [Scania Template](https://github.com/guifelipeeh/ScaniaTemplate) — template institucional e showroom desenvolvido com React, TypeScript e Vite.
+
+## Atuação e estudos
+
+- Professor de Hardware e Informática
+- Sistemas de Informação — Unoeste e Descomplica Faculdade das Américas

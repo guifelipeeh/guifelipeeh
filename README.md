@@ -7,7 +7,7 @@ Tenho interesse em tecnologia aplicada à educação e no desenvolvimento de pro
 ## Projetos em destaque
 
 - [Portfólio pessoal](https://github.com/guifelipeeh/portfolio) — meu portfólio web.
-- [Scania Template](https://github.com/guifelipeeh/ScaniaTemplate) — template institucional e showroom desenvolvido com React, TypeScript e Vite.
+- [Scania Template](https://github.com/guifelipeeh/ScaniaTemplate) — protótipo de showroom institucional baseado em template do Google AI Studio (React, TypeScript e Vite).
 
 ## Atuação e estudos
 
